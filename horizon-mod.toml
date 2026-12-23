@@ -1,0 +1,16 @@
+id = "fullbright_nofog"
+name = "Fullbright & NoFog"
+version = "2.0.0"
+description = "Toggle full brightness and the world's fog with a key, a command or the settings page."
+authors = ["Nirokx"]
+license = "MIT"
+homepage = "https://github.com/Nirokx/horizon-fullbright-nofog"
+issues = "https://github.com/Nirokx/horizon-fullbright-nofog/issues"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

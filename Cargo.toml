@@ -1,14 +1,11 @@
 [package]
-name = "horizon-fullbright-nofog"
-version = "1.0.0"
+name = "mod-fullbright_nofog"
+version = "2.0.0"
 edition = "2024"
 license = "MIT"
-description = "Fullbright & NoFog: a native Horizon mod that toggles full brightness and fog"
+description = "Fullbright & NoFog: toggles full brightness and fog in Horizon"
 publish = false
 
-[lib]
-# This exact source is also injected as `crate::game::fullbright_nofog` by
-# horizon-mixins; the hook helpers only compile inside Horizon.
-path = "mixins/fullbright_nofog/runtime.rs"
-
 [dependencies]
+# The pinned SDK's API crate, fetched into .horizon/sdk/ by any `cargo horizon-mod` command.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

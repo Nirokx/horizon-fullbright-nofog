@@ -1,0 +1,11 @@
+{
+  "fullbright_nofog.setting.fullbright": "Fullbright",
+  "fullbright_nofog.setting.fullbright.tooltip": "Draws the world at full light. The same switch as Horizon's own Fullbright in Video Settings; Horizon keeps it off on other people's servers.",
+  "fullbright_nofog.setting.nofog": "NoFog",
+  "fullbright_nofog.setting.nofog.tooltip": "Clears the fog in the air. Some servers may not allow this.",
+  "fullbright_nofog.setting.fluids": "NoFog in Water & Lava",
+  "fullbright_nofog.setting.fluids.tooltip": "While NoFog is on, also clears the fog in water, lava and powder snow.",
+  "fullbright_nofog.key.category": "Fullbright & NoFog",
+  "fullbright_nofog.key.fullbright": "Toggle Fullbright",
+  "fullbright_nofog.key.nofog": "Toggle NoFog"
+}
